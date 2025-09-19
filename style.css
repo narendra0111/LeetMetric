@@ -1,0 +1,164 @@
+/* Reset & base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #2f3242;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  background-color: #3b3b3b;
+  padding: 30px;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* User input section */
+.user-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.user-container p {
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+.user-input-container {
+  display: flex;
+  gap: 10px;
+}
+
+#user-input {
+  flex: 1;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+}
+
+#search-btn {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: none;
+  background-color: #4CAF50;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+#search-btn:hover {
+  background-color: #45a049;
+}
+
+/* Progress circles */
+.circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  background: conic-gradient(#299f5d var(--progress-degree, 0%), #283a2e 0%);
+  font-size: 1rem;
+  color: white;
+  font-weight: 700;
+}
+
+.circle::before {
+  content: "";
+  position: absolute;
+  width: 90px; /* smaller inner circle */
+  height: 90px;
+  background-color: #3b3b3b; /* match your card background */
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.circle span,
+.circle p {
+  position: relative;
+  z-index: 2; /* text above the inner circle */
+}
+
+/* Progress container */
+.progress {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+/* Stats cards */
+.stats-cards {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.card {
+  background-color: #444;
+  width: 45%;
+  padding: 15px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  min-height: 4rem;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+.card h4 {
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+  color: #eee;
+}
+.card p {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #4CAF50;
+}
+.card:hover {
+  background-color: #555;
+  transform: scale(1.05);
+}
+
+.footer, .credit {
+  text-align: center;
+  color: #aaa;        /* light grey */
+  font-size: 0.9rem;
+  margin-top: 20px;
+  font-family: 'Arial', sans-serif;
+}
+.credit {
+  text-align: center;
+  color: #aaa;
+  font-size: 0.9rem;
+  margin-top: 20px;
+}
